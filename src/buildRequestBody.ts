@@ -195,7 +195,8 @@ export function extractApiErrorMessage(payload: unknown): string | undefined {
     }
   }
   if (isPlainObject(value)) {
-    const message = (value.message as string) ?? (value.error as string) ?? undefined;
+    const message =
+      typeof value.message === 'string' ? value.message : typeof value.error === 'string' ? value.error : undefined;
     const details = formatValidationDetails(value.details);
     if (!details) return message;
     return message ? `${message} (${details})` : details;
