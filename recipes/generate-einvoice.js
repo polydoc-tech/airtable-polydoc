@@ -85,8 +85,18 @@ async function polydocConvert({ baseUrl, apiKey, sandbox, endpoint, body }) {
     let detail = await res.text();
     try {
       const p = JSON.parse(detail);
-      detail = p.message || p.error || detail;
-    } catch {}
+      const message = p.message || p.error || '';
+      // A 400 from request validation names each failing field in details: [{ path, message }].
+      const fields = Array.isArray(p.details)
+        ? p.details
+            .filter((d) => d && typeof d.message === 'string')
+            .map((d) => (d.path ? `${d.path}: ${d.message}` : d.message))
+            .join('; ')
+        : '';
+      detail = (fields ? (message ? `${message} (${fields})` : fields) : message) || detail;
+    } catch {
+      /* keep raw text */
+    }
     throw new Error(`PolyDoc ${endpoint} failed (${res.status}): ${detail}`);
   }
   return {
