@@ -36,7 +36,7 @@ jobs:
           }
 
   guard:
-    uses: polydoc-tech/.github/.github/workflows/guard.yml@1a0b093073b502d44e6404d49b5735c90dbb0d38 # main
+    uses: polydoc-tech/.github/.github/workflows/guard.yml@566aba53f6ffcacb373c18e9c7c21c63e63ea279 # main
     with:
       source-paths: src/ recipes/
 
