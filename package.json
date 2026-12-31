@@ -2,16 +2,13 @@
   "name": "airtable-polydoc",
   "version": "0.1.0",
   "private": true,
-  "description": "PolyDoc connector for Airtable - HTML/URL to PDF, screenshots, and EU e-invoices (Factur-X / ZUGFeRD). Run-a-script recipes plus the shared request builder used by the Blocks SDK extension.",
+  "description": "PolyDoc connector for Airtable: HTML/URL to PDF and screenshots. Run-a-script recipes plus the shared request builder used by the Blocks SDK extension.",
   "keywords": [
     "airtable",
     "polydoc",
     "pdf",
     "html-to-pdf",
-    "screenshot",
-    "e-invoice",
-    "factur-x",
-    "zugferd"
+    "screenshot"
   ],
   "license": "MIT",
   "homepage": "https://polydoc.tech",

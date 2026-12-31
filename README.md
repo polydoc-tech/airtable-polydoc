@@ -1,7 +1,7 @@
 # PolyDoc for Airtable
 
-Generate PDFs, screenshots, and EU e-invoices (Factur-X / ZUGFeRD) from your
-Airtable data with [PolyDoc](https://polydoc.tech).
+Generate PDFs and screenshots from your Airtable data with
+[PolyDoc](https://polydoc.tech), an EU-hosted HTML to PDF and screenshot API.
 
 This repo holds two things:
 
@@ -9,7 +9,7 @@ This repo holds two things:
    script"** action. Available now. Three angles, mirroring the PolyDoc product:
    - [`html-url-to-pdf.js`](recipes/html-url-to-pdf.js) - render a URL, inline HTML, or a saved template to PDF
    - [`url-to-screenshot.js`](recipes/url-to-screenshot.js) - capture a screenshot of a URL or HTML
-   - [`generate-einvoice.js`](recipes/generate-einvoice.js) - produce a hybrid EN 16931 e-invoice PDF
+   - [`generate-einvoice.js`](recipes/generate-einvoice.js) - produce a Factur-X / ZUGFeRD e-invoice PDF
 2. **`src/buildRequestBody.ts`** - the shared, unit-tested PolyDoc request builder.
    Used by the recipes' logic today and by the Blocks SDK Marketplace extension
    (planned).
